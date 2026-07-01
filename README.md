@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0046-permutations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0046-permutations) |
 | [0724-find-pivot-index](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0724-find-pivot-index) |
 | [2574-left-and-right-sum-differences](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2574-left-and-right-sum-differences) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
@@ -34,4 +35,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0392-is-subsequence) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
