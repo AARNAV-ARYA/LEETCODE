@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0287-find-the-duplicate-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0713-subarray-product-less-than-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0713-subarray-product-less-than-k) |
@@ -113,4 +114,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
