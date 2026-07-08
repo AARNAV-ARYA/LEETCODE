@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [2810-faulty-keyboard](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2810-faulty-keyboard) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3931-check-adjacent-digit-differences) |
 ## Dynamic Programming
 |  |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0089-gray-code](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0089-gray-code) |
+| [3894-traffic-signal-color](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -132,4 +134,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2810-faulty-keyboard](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2810-faulty-keyboard) |
+| [3894-traffic-signal-color](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
