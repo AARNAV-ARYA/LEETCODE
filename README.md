@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0541-reverse-string-ii) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+| [2810-faulty-keyboard](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2810-faulty-keyboard) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -123,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0278-first-bad-version) |
+## Simulation
+|  |
+| ------- |
+| [2810-faulty-keyboard](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2810-faulty-keyboard) |
 <!---LeetCode Topics End-->
