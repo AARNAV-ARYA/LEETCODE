@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0058-length-of-last-word) |
 | [0344-reverse-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0541-reverse-string-ii) |
