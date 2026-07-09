@@ -1,11 +1,9 @@
 class Solution:
     def sortArrayByParity(self, nums: List[int]) -> List[int]:
-        even , odd = [], []
+        x = 0
 
-        for x in nums:
-            if x %2 ==0:
-                even.append(x)
-            else:
-                odd.append(x)
-        arr= even + odd
-        return arr
+        for i in range(len(nums)):
+            if nums[i] % 2 == 0:
+                nums[i],nums[x] = nums[x],nums[i]
+                x += 1
+        return nums
