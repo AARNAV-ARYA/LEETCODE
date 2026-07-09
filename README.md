@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [3866-first-unique-even-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3866-first-unique-even-element) |
+| [3945-digit-frequency-score](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3945-digit-frequency-score) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0089-gray-code](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0089-gray-code) |
 | [3894-traffic-signal-color](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3894-traffic-signal-color) |
+| [3945-digit-frequency-score](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3945-digit-frequency-score) |
 ## Rolling Hash
 |  |
 | ------- |
