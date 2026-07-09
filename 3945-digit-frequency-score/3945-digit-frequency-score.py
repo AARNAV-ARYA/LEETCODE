@@ -3,9 +3,9 @@ class Solution:
         
         ans =0
 
-        arr = [int(x) for x in str(n)]
+        freq = Counter(str(n))
 
-        for x in set(arr):
-            ans += arr.count(x)*x
+        for x in set(str(n)):
+            ans += freq[x] * int(x)
 
         return ans 
