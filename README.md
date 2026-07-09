@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0541-reverse-string-ii) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+| [2351-first-letter-to-appear-twice](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
 | [2810-faulty-keyboard](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2810-faulty-keyboard) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3894-traffic-signal-color) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+| [2351-first-letter-to-appear-twice](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
 | [3866-first-unique-even-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3866-first-unique-even-element) |
 | [3945-digit-frequency-score](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3945-digit-frequency-score) |
 ## Bit Manipulation
@@ -98,11 +100,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0287-find-the-duplicate-number) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+| [2351-first-letter-to-appear-twice](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [2351-first-letter-to-appear-twice](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
 | [3866-first-unique-even-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3866-first-unique-even-element) |
 ## Divide and Conquer
 |  |
