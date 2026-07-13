@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1288-remove-covered-intervals](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1288-remove-covered-intervals) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1732-find-the-highest-altitude](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1732-find-the-highest-altitude) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2574-left-and-right-sum-differences](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2574-left-and-right-sum-differences) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0724-find-pivot-index) |
+| [1732-find-the-highest-altitude](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1732-find-the-highest-altitude) |
 | [2574-left-and-right-sum-differences](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2574-left-and-right-sum-differences) |
 ## Greedy
 |  |
