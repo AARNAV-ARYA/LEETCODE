@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2269-find-the-k-beauty-of-a-number](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
 | [2810-faulty-keyboard](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2810-faulty-keyboard) |
+| [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3794-reverse-string-prefix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [2351-first-letter-to-appear-twice](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
+| [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
 | [3866-first-unique-even-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3866-first-unique-even-element) |
 | [3945-digit-frequency-score](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3945-digit-frequency-score) |
 ## Bit Manipulation
