@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0287-find-the-duplicate-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0594-longest-harmonious-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0594-longest-harmonious-subsequence) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0713-subarray-product-less-than-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0724-find-pivot-index) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0594-longest-harmonious-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0594-longest-harmonious-subsequence) |
 | [0905-sort-array-by-parity](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [1288-remove-covered-intervals](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
+| [0594-longest-harmonious-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0594-longest-harmonious-subsequence) |
 | [0713-subarray-product-less-than-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0713-subarray-product-less-than-k) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Hash Table
@@ -133,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0594-longest-harmonious-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0594-longest-harmonious-subsequence) |
 | [1331-rank-transform-of-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [2351-first-letter-to-appear-twice](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
@@ -155,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
+| [0594-longest-harmonious-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0594-longest-harmonious-subsequence) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [2351-first-letter-to-appear-twice](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
 | [3866-first-unique-even-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3866-first-unique-even-element) |
