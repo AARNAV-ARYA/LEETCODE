@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [1732-find-the-highest-altitude](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1732-find-the-highest-altitude) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2108-find-first-palindromic-string-in-the-array) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 ## Sorting
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
+| [1403-minimum-subsequence-in-non-increasing-order](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
 ## Two Pointers
 |  |
