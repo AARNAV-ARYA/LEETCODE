@@ -1,6 +1,6 @@
 class Solution:
     def findGCD(self, nums: List[int]) -> int:
-        nums.sort()
+
         
 
         def gcd(a,b):
@@ -8,6 +8,6 @@ class Solution:
                 a,b = b, a%b
             return a 
 
-        return gcd(nums[0],nums[-1])
+        return gcd(min(nums),max(nums)) #more better complexity than the sorting(nlog n) and min max is O(n)+O(n)= O(n)
 
         
