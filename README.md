@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0392-is-subsequence) |
 | [0412-fizz-buzz](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0415-add-strings) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0541-reverse-string-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0541-reverse-string-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0557-reverse-words-in-a-string-iii) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0415-add-strings) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0412-fizz-buzz) |
+| [0415-add-strings](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0415-add-strings) |
 | [1260-shift-2d-grid](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1260-shift-2d-grid) |
 | [2810-faulty-keyboard](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2810-faulty-keyboard) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3867-sum-of-gcd-of-formed-pairs) |
