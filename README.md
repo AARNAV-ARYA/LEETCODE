@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0392-is-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0392-is-subsequence) |
 ## Backtracking
 |  |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0089-gray-code) |
 | [0258-add-digits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0263-ugly-number) |
@@ -295,4 +297,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1757-recyclable-and-low-fat-products](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1757-recyclable-and-low-fat-products) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
