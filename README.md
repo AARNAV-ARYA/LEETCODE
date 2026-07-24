@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0724-find-pivot-index) |
 | [0896-monotonic-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0905-sort-array-by-parity) |
+| [1051-height-checker](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1051-height-checker) |
 | [1260-shift-2d-grid](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1260-shift-2d-grid) |
 | [1288-remove-covered-intervals](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0561-array-partition) |
 | [0594-longest-harmonious-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0594-longest-harmonious-subsequence) |
 | [0905-sort-array-by-parity](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0905-sort-array-by-parity) |
+| [1051-height-checker](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1051-height-checker) |
 | [1288-remove-covered-intervals](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1288-remove-covered-intervals) |
 | [1331-rank-transform-of-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -337,4 +339,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0561-array-partition) |
+| [1051-height-checker](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
