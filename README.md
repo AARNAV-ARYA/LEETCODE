@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0016-3sum-closest) |
 | [0046-permutations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0046-permutations) |
 | [0088-merge-sorted-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0118-pascals-triangle) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0389-find-the-difference) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0016-3sum-closest) |
 | [0061-rotate-list](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0141-linked-list-cycle) |
