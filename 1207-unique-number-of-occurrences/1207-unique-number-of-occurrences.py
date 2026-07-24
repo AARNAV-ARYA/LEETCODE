@@ -4,9 +4,9 @@ class Solution:
 
         seen = set()
 
-        for x in set(arr):
-            if freq[x] in seen:
+        for x in freq.values():
+            if x in seen:
                 return False 
             else:
-                seen.add(freq[x])
+                seen.add(x)
         return True 
