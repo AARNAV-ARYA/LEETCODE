@@ -3,7 +3,7 @@ class Solution:
         freq = Counter(magazine)
 
         for x in ransomNote:
-            if x in magazine and freq[x] >= 1:
+            if freq[x]>0:
                 freq[x] -=1
 
             else:
