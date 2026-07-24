@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0046-permutations) |
 | [0088-merge-sorted-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0088-merge-sorted-array) |
+| [0118-pascals-triangle](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0137-single-number-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0070-climbing-stairs) |
+| [0118-pascals-triangle](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0264-ugly-number-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0264-ugly-number-ii) |
 | [0392-is-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0392-is-subsequence) |
 ## Backtracking
