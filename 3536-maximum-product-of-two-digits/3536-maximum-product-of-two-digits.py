@@ -1,6 +1,15 @@
 class Solution:
     def maxProduct(self, n: int) -> int:
-        x = sorted(str(n))
+        first, second = 0,0
 
+        for x in str(n):
+            x = int(x)
+             
+            if x >= first:
+                second = first
+                first = x
 
-        return int(x[-1]) * int(x[-2])
+            elif x> second:
+                second = x
+
+        return first * second
