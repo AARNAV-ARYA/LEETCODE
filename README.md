@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0058-length-of-last-word) |
+| [0257-binary-tree-paths](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0257-binary-tree-paths) |
 | [0316-remove-duplicate-letters](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0345-reverse-vowels-of-a-string) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0046-permutations) |
 | [0089-gray-code](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0089-gray-code) |
+| [0257-binary-tree-paths](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0257-binary-tree-paths) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Binary Search
 |  |
@@ -342,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
@@ -353,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
@@ -365,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
