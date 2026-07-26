@@ -6,23 +6,18 @@
 #         self.right = right
 class Solution:
     def sumNumbers(self, root: Optional[TreeNode]) -> int:
-        path = []
-        ans = 0
-        def dfs(node):
-            nonlocal ans
+
+        def dfs(node, ans):
+
             if not node:
-                return 
+                return 0
 
-            path.append(str(node.val))
+            ans = ans * 10 + node.val
 
-            if not node.left and not node.right:
-                ans += int("".join(path))
-            else:
-                dfs(node.left)
-                dfs(node.right)
+            if not node.right and not node.left:
+                return ans
 
-            path.pop()
+            return dfs(node.left, ans) + dfs(node.right,  ans)
 
-        dfs(root)
+        return dfs(root, 0)
 
-        return ans
