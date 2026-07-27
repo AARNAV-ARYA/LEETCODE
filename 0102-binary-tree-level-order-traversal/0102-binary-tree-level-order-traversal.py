@@ -9,12 +9,12 @@ class Solution:
         if not root:
             return []
 
-        q= deque([root])
+        q = deque([root])
+        
         ans = []
 
-        while q:
+        while q:    
             level = []
-
             for _ in range(len(q)):
                 node = q.popleft()
                 level.append(node.val)
@@ -27,3 +27,5 @@ class Solution:
 
             ans.append(level)
         return ans 
+
+             
