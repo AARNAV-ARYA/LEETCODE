@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1732-find-the-highest-altitude](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1732-find-the-highest-altitude) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2974-minimum-number-game](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2974-minimum-number-game) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
@@ -215,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1207-unique-number-of-occurrences](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
 | [1331-rank-transform-of-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
+| [1636-sort-array-by-increasing-frequency](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2351-first-letter-to-appear-twice](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
