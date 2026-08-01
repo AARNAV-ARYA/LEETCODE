@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0896-monotonic-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [1051-height-checker](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1051-height-checker) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0594-longest-harmonious-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0594-longest-harmonious-subsequence) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1207-unique-number-of-occurrences](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
 | [1331-rank-transform-of-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0190-reverse-bits) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Linked List
 |  |
 | ------- |
@@ -394,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -446,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0700-search-in-a-binary-search-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Breadth-First Search
 |  |
 | ------- |
