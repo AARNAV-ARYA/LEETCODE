@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0287-find-the-duplicate-number](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0303-range-sum-query-immutable) |
+| [0347-top-k-frequent-elements](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0494-target-sum](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0494-target-sum) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0389-find-the-difference](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
 | [0264-ugly-number-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0264-ugly-number-ii) |
+| [0347-top-k-frequent-elements](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0389-find-the-difference) |
@@ -249,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0594-longest-harmonious-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0594-longest-harmonious-subsequence) |
@@ -264,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0190-reverse-bits) |
+| [0347-top-k-frequent-elements](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 ## Linked List
 |  |
@@ -345,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0264-ugly-number-ii) |
+| [0347-top-k-frequent-elements](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1046-last-stone-weight](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -520,4 +526,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0303-range-sum-query-immutable) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
