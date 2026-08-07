@@ -6,16 +6,19 @@ class Solution(object):
         :rtype: List[List[int]]
         """
         heap =[]
+        
 
         for x, y in points:
             dist = x*x + y*y
-            heapq.heappush(heap, (dist , [x, y]))
+            heapq.heappush(heap, (-dist , [x, y]))
 
+            if len(heap) > k:
+                heapq.heappop(heap)
 
-        ans = []
-        for _ in range(k):
-            val , final = heapq.heappop(heap)
-            ans.append(final)
+        ans= []
+        
+        for dist , val in heap:
+            ans.append(val)
 
         return ans 
 
