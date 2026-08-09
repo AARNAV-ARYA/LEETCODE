@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0628-maximum-product-of-three-numbers) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0692-top-k-frequent-words](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0692-top-k-frequent-words) |
+| [0695-max-area-of-island](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0713-subarray-product-less-than-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0733-flood-fill) |
@@ -379,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0695-max-area-of-island](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0733-flood-fill) |
 | [1260-shift-2d-grid](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1260-shift-2d-grid) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -472,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0695-max-area-of-island](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0814-binary-tree-pruning](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0814-binary-tree-pruning) |
@@ -528,6 +531,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0695-max-area-of-island](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -578,4 +582,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0229-majority-element-ii) |
+## Union-Find
+|  |
+| ------- |
+| [0695-max-area-of-island](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
