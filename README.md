@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0896-monotonic-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [0973-k-closest-points-to-origin](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
+| [0994-rotting-oranges](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1051-height-checker) |
 | [1207-unique-number-of-occurrences](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0695-max-area-of-island](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1260-shift-2d-grid](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1260-shift-2d-grid) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Combinatorics
@@ -535,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [0994-rotting-oranges](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0994-rotting-oranges) |
 ## Counting Sort
 |  |
 | ------- |
