@@ -488,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0543-diameter-of-binary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0684-redundant-connection](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -551,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0417-pacific-atlantic-water-flow) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0684-redundant-connection](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0733-flood-fill) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0783-minimum-distance-between-bst-nodes) |
@@ -607,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0130-surrounded-regions) |
+| [0684-redundant-connection](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0695-max-area-of-island) |
 ## Graph Theory
 |  |
@@ -614,6 +617,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0133-clone-graph) |
 | [0207-course-schedule](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0210-course-schedule-ii) |
+| [0684-redundant-connection](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0684-redundant-connection) |
 ## Topological Sort
 |  |
 | ------- |
