@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2091-removing-minimum-and-maximum-from-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2574-left-and-right-sum-differences](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2574-left-and-right-sum-differences) |
 | [2974-minimum-number-game](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2974-minimum-number-game) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0605-can-place-flowers) |
 | [1403-minimum-subsequence-in-non-increasing-order](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1403-minimum-subsequence-in-non-increasing-order) |
+| [2091-removing-minimum-and-maximum-from-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
