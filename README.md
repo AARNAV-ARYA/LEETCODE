@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0016-3sum-closest) |
 | [0046-permutations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0089-gray-code) |
 | [0113-path-sum-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0257-binary-tree-paths) |
@@ -262,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0089-gray-code) |
 | [0137-single-number-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0190-reverse-bits) |
