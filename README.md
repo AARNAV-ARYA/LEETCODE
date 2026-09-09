@@ -343,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3536-maximum-product-of-two-digits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3536-maximum-product-of-two-digits) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3870-count-commas-in-range](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
 | [3894-traffic-signal-color](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3894-traffic-signal-color) |
 | [3945-digit-frequency-score](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3945-digit-frequency-score) |
