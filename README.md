@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
+| [3498-reverse-degree-of-a-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3794-reverse-string-prefix](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3794-reverse-string-prefix) |
@@ -376,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1260-shift-2d-grid](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1260-shift-2d-grid) |
 | [2810-faulty-keyboard](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2810-faulty-keyboard) |
 | [2974-minimum-number-game](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2974-minimum-number-game) |
+| [3498-reverse-degree-of-a-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3894-traffic-signal-color](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3925-concatenate-array-with-reverse) |
