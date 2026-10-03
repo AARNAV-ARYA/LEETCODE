@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0896-monotonic-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0896-monotonic-array) |
 | [0905-sort-array-by-parity](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0905-sort-array-by-parity) |
+| [0953-verifying-an-alien-dictionary](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0953-verifying-an-alien-dictionary) |
 | [0973-k-closest-points-to-origin](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1046-last-stone-weight) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0692-top-k-frequent-words](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0692-top-k-frequent-words) |
 | [0917-reverse-only-letters](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0917-reverse-only-letters) |
+| [0953-verifying-an-alien-dictionary](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0953-verifying-an-alien-dictionary) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1556-thousand-separator](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1556-thousand-separator) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0594-longest-harmonious-subsequence](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0594-longest-harmonious-subsequence) |
 | [0692-top-k-frequent-words](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0692-top-k-frequent-words) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
+| [0953-verifying-an-alien-dictionary](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0953-verifying-an-alien-dictionary) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1207-unique-number-of-occurrences](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1207-unique-number-of-occurrences) |
 | [1331-rank-transform-of-an-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
