@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3397-maximum-number-of-distinct-elements-after-operations](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3397-maximum-number-of-distinct-elements-after-operations) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Sorting
 |  |
@@ -361,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3312-sorted-gcd-pair-queries](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3312-sorted-gcd-pair-queries) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3536-maximum-product-of-two-digits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3536-maximum-product-of-two-digits) |
+| [3723-maximize-sum-of-squares-of-digits](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3870-count-commas-in-range) |
