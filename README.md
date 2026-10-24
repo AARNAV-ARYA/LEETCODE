@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2351-first-letter-to-appear-twice) |
+| [2409-count-days-spent-together](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2409-count-days-spent-together) |
 | [2810-faulty-keyboard](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2810-faulty-keyboard) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2409-count-days-spent-together](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2409-count-days-spent-together) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3312-sorted-gcd-pair-queries](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3312-sorted-gcd-pair-queries) |
