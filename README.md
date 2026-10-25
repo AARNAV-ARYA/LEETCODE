@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1979-find-greatest-common-divisor-of-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [2293-min-max-game](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2293-min-max-game) |
 | [2574-left-and-right-sum-differences](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/0415-add-strings) |
 | [1260-shift-2d-grid](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/1260-shift-2d-grid) |
+| [2293-min-max-game](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2293-min-max-game) |
 | [2810-faulty-keyboard](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2810-faulty-keyboard) |
 | [2974-minimum-number-game](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/2974-minimum-number-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/AARNAV-ARYA/LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
